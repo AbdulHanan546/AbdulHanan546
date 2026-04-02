@@ -1,6 +1,9 @@
 # 💫 About Me:
 I am currently working on Full Stack development<br>I also have expertise in Generative AI<br>My tech stack is MERN/MEAN<br>I also have grip on Django as well<br>I am currently learning about Deep learning and Neural Network stuff<br>I love building system architectures and then bringing them to life through development
 
+# How to reach me:
+
+abdlhanan987@gmail.com
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/abdulhanan4560) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdul-hanan-8a7220293) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@abdlhanan987) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdlhanan987@gmail.com) 
